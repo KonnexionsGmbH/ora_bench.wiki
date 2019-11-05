@@ -11,4 +11,5 @@
 1. [open/2019.11.05/wwe] Java: generating language specific configuration files 
 1. [open/2019.11.05/wwe] Overall: databases via docker containers
 1. [open/2019.11.05/wwe] Overall: Travis/CI integration
+1. [open/2019.11.05/wwe] Overall: Wiki: new
 1. [open/2019.11.05/wwe] Python / cx_Oracle: new
